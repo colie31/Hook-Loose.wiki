@@ -70,5 +70,5 @@
 * `Cart` has one `User`
 * `Cart` has many `Items`
  
-![Database Schema](Hook-Loose/frontend/src/pics/databaseSchema/databaseSchema.png
+![Database Schema](./frontend/src/pics/databaseSchema/databaseSchema.png
 )
