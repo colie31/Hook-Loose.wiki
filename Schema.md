@@ -23,7 +23,7 @@
 |  column name  |   data type   |   details     | 
 | ------------- | ------------- | ------------- | 
 |      id       |    integer    | primary key, unique  | 
-|  description  |    string     |   not null    |
+|  description  |    text       |   not null    |
 |     price     |    decimal    |   not null    | 
 |    rating     |    decimal    |   not null    |  
 |   quantity    |    integer    |   not null    | 
