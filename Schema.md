@@ -71,4 +71,14 @@
 
 * `Cart` has one `User`
 * `Cart` has many `Items`
+
+***
+## `Cart`
+
+|  column name  |   data type   |   details     | 
+| ------------- | ------------- | ------------- | 
+|      id       |    integer    | primary key, unique  | 
+|     name      |    string     | not null |
+
+
  
